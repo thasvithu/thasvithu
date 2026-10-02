@@ -38,7 +38,7 @@
 
 I am **Vimalathas Vithusan**, an **AI Engineer from Sri Lanka**, focused on architecting and deploying **production-ready AI systems**, **ML pipelines**, and **LLM-powered applications** backed by scalable backend services.
 
-- 🔭 **Current Role:** Backend Developer (AI Systems) at **Sparta Capital**
+- 🔭 **Current Role:** Full-Stack AI Engineer **@Sparta Capital**
 - 🚀 **Focus Areas:** ML Systems, RAG Architectures, AI Agents, Scalable FastAPI Services, CI/CD & Cloud Deployment
 - 🤝 **Open to Collaborate On:** AI products, ML infrastructure, and generative AI applications
 - 💬 **Ask Me About:** Python, ML pipelines, RAG systems, backend engineering, AI system design
