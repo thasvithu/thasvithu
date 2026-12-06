@@ -8,7 +8,7 @@
   <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
 </p>
 
-<h1 align="center">Hi, I'm Vimalathas Vithusan 👋</h1>
+<h1 align="center">Hi, I'm Vithusan Vimalathas 👋</h1>
 
 <p align="center">
   <strong>AI Engineer</strong> · ML Systems · Generative AI · RAG & LLM Applications · Backend for AI Systems
